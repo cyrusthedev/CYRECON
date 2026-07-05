@@ -1,0 +1,5 @@
+# One entry per line. Wildcards allowed.
+# Example:
+# *.example.com
+# example.com
+# api.example.com

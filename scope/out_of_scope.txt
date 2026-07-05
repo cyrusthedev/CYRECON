@@ -1,0 +1,5 @@
+# One entry per line. Wildcards allowed.
+# Example:
+# blog.example.com
+# status.example.com
+# *.staging.example.com
